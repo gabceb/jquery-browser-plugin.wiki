@@ -1,0 +1,1 @@
+Welcome to the jquery-browser-plugin wiki!
