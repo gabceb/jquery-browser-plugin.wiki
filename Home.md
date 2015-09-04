@@ -1,1 +1,1 @@
-Welcome to the jquery-browser-plugin wiki!
+Welcome to the jquery-browser-plu
